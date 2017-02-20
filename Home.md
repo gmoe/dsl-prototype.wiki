@@ -9,6 +9,7 @@ This wiki is where you can find documentation on different syntax and language m
 ## Generative Modules
 
 * [[Xenakis sieves|Xenakis Sieves]]
+* [[Markov chains|Markov Chains]]
 
 ## Output Modules
 
