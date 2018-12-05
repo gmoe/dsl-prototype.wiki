@@ -1,5 +1,5 @@
 # What Are Sieves?
-Xenakis sieves are a method for creating symmetrical and complex integer sequences created by [Iannis Xenakis][xenakis]. Sieves consist of a step size `i` and a modulo value `m`, and are defined in shorthand using the `` `@` `` notation. A *sieve* defined as ``3`@`0`` will result in the following *residue*:
+Xenakis sieves are a method for creating symmetrical and complex integer sequences created by [Iannis Xenakis](https://en.wikipedia.org/wiki/Iannis_Xenakis). Sieves consist of a step size `i` and a modulo value `m`, and are defined in shorthand using the `` `@` `` notation. A *sieve* defined as ``3`@`0`` will result in the following *residue*:
 
 ```
 0, 3, 6, 9, ..., 3n
@@ -85,4 +85,3 @@ res13: IndexedSeq[Int] = Vector(1, 3, 5, 7, 9)
 Sieves have multiple uses due to their symmetrical and complex nature, such as defining a set of pitches in a serialistic piece, creating a melodic line, or a sequence of beats.
 
 **TODO**: Provide examples...
-[xenakis]: https://en.wikipedia.org/wiki/Iannis_Xenakis
